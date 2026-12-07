@@ -1,6 +1,5 @@
 strings/HuffmanGenerator.class
 sorting/Union.class
-strings/AutoCompleterGenerator$1.class
 sorting/BinaryHeap.class
 graphs/TaskScheduler.class
 sorting/FixQuickSort.class
@@ -11,7 +10,6 @@ searching/Bitset.class
 strings/AutoCompleter.class
 graphs/GlobalWarmingPaths$Point.class
 searching/BinarySearchTreeHigher.class
-sorting/LinkedListImpl$1.class
 fundamentals/SegmentedList.class
 sorting/GlobalWarming.class
 searching/BinarySearchTree.class
@@ -96,11 +94,9 @@ graphs/SmallestPrice$Pair.class
 graphs/ComputerVirus.class
 searching/ArrayBSTDelete.class
 searching/RedBlackTreeConverter$Color.class
-fundamentals/CircularLinkedList$1.class
 graphs/ConnectedComponentsInstanceGenerator.class
 searching/SleighRanking.class
 searching/BuggyBST.class
-strings/AutoCompleter$1.class
 strings/Huffman.class
 fundamentals/LinkedStack$Node.class
 searching/CandiesBag.class
