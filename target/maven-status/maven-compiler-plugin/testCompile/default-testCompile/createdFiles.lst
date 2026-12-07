@@ -18,10 +18,12 @@ sorting/MinPQLinkedTest.class
 graphs/IntegerTransformationTest.class
 fundamentals/StackWithTwoQueuesTest.class
 graphs/ErdosTest.class
+graphs/WorldCupShootingTest.class
 graphs/ToyInventoryTest.class
 graphs/BreadthFirstShortestPathsTest.class
 graphs/EvacuationTest.class
 searching/ArrayBSTDeleteTest.class
+graphs/DonationDriveTest.class
 sorting/TernaryHeapTest.class
 graphs/ConnectedComponentsTest.class
 graphs/ElectricityTest.class
@@ -35,6 +37,7 @@ strings/RabinKarpTest.class
 sorting/RadixSortTest.class
 searching/ArcadeRankingTest.class
 searching/BuggyBSTTest.class
+sorting/WorldCupLeaderboardTest.class
 graphs/GlobalWarmingPathsTest.class
 searching/MonkeysTest.class
 sorting/MedianTest.class

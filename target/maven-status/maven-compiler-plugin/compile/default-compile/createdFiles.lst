@@ -48,10 +48,12 @@ fundamentals/FileSystem$File.class
 sorting/Median$Vector.class
 fundamentals/FList$1.class
 fundamentals/FList$Nil.class
+graphs/DonationDrive.class
 fundamentals/Stack.class
 strings/AutoCompleterGenerator$AutoCompleterBaseLine.class
 fundamentals/FList$Cons.class
 searching/Monkeys$OperationMonkey.class
+graphs/WorldCupShooting.class
 graphs/Wildfire.class
 graphs/SmallestPrice.class
 graphs/GalaxyPath.class
@@ -76,6 +78,7 @@ searching/LRUCache.class
 sorting/BinaryHeapGenerator.class
 sorting/GlobalWarmingImpl.class
 fundamentals/ArrayStack.class
+sorting/WorldCupLeaderboard.class
 graphs/Evacuation.class
 graphs/GlobalWarmingGenerator.class
 strings/RabinKarp.class
@@ -112,6 +115,7 @@ searching/Node.class
 sorting/LinkedListImpl$Node.class
 sorting/PancakeSorting.class
 searching/PreorderToBST.class
+graphs/DonationDrive$Graph.class
 graphs/BreadthFirstShortestPathsInstanceGenerator.class
 sorting/ClosestPair.class
 graphs/Digraph.class
