@@ -57,8 +57,8 @@
 /__w/algorithms_exercises/algorithms_exercises/algorithms_exercises_students/src/main/java/graphs/GlobalWarmingPaths.java
 /__w/algorithms_exercises/algorithms_exercises/algorithms_exercises_students/src/main/java/sorting/BinaryHeap.java
 /__w/algorithms_exercises/algorithms_exercises/algorithms_exercises_students/src/main/java/graphs/Wildfire.java
-/__w/algorithms_exercises/algorithms_exercises/algorithms_exercises_students/src/main/java/searching/ArrayBSTDelete.java
 /__w/algorithms_exercises/algorithms_exercises/algorithms_exercises_students/src/main/java/searching/BinarySearchTreeGenerator.java
+/__w/algorithms_exercises/algorithms_exercises/algorithms_exercises_students/src/main/java/searching/ArrayBSTDelete.java
 /__w/algorithms_exercises/algorithms_exercises/algorithms_exercises_students/src/main/java/sorting/Union.java
 /__w/algorithms_exercises/algorithms_exercises/algorithms_exercises_students/src/main/java/sorting/ClosestPairGenerator.java
 /__w/algorithms_exercises/algorithms_exercises/algorithms_exercises_students/src/main/java/sorting/CardSorter.java
@@ -70,8 +70,8 @@
 /__w/algorithms_exercises/algorithms_exercises/algorithms_exercises_students/src/main/java/sorting/TrainingSessions.java
 /__w/algorithms_exercises/algorithms_exercises/algorithms_exercises_students/src/main/java/sorting/Median.java
 /__w/algorithms_exercises/algorithms_exercises/algorithms_exercises_students/src/main/java/strings/RabinKarp.java
-/__w/algorithms_exercises/algorithms_exercises/algorithms_exercises_students/src/main/java/searching/ArrayBST.java
 /__w/algorithms_exercises/algorithms_exercises/algorithms_exercises_students/src/main/java/searching/BuggyBST.java
+/__w/algorithms_exercises/algorithms_exercises/algorithms_exercises_students/src/main/java/searching/ArrayBST.java
 /__w/algorithms_exercises/algorithms_exercises/algorithms_exercises_students/src/main/java/graphs/ConnectedComponents.java
 /__w/algorithms_exercises/algorithms_exercises/algorithms_exercises_students/src/main/java/strings/AutoCompleter.java
 /__w/algorithms_exercises/algorithms_exercises/algorithms_exercises_students/src/main/java/searching/LinearProbingHashST.java

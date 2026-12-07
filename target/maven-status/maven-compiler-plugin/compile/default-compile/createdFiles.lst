@@ -60,8 +60,8 @@ graphs/DepthFirstPaths.class
 graphs/ToyInventory.class
 sorting/SortLinkedList$1.class
 searching/ArrayBST.class
-searching/BirthdayMap.class
 searching/BinarySearchTreeHigher$Node.class
+searching/BirthdayMap.class
 graphs/WordTransformationSP.class
 searching/RedBlackTreeConverter$RBNode.class
 strings/IncrementalHashInstanceGenerator$Instance.class

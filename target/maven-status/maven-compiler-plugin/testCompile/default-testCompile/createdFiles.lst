@@ -1,7 +1,7 @@
 graphs/MazeTest.class
 searching/BinarySearchTreeTest.class
-sorting/PhotoTest.class
 sorting/AggregateTest.class
+sorting/PhotoTest.class
 searching/BinarySearchTreeHigherTest.class
 searching/BinarySearchTreeIteratorTest.class
 fundamentals/FileSystemTest.class
@@ -26,8 +26,8 @@ sorting/TernaryHeapTest.class
 graphs/ConnectedComponentsTest.class
 graphs/ElectricityTest.class
 graphs/TrainsTest.class
-searching/CandiesBagTest.class
 searching/ArcadeRankingTest$MyPlayers.class
+searching/CandiesBagTest.class
 graphs/TaskSchedulerTest.class
 fundamentals/LinkedChainTest.class
 sorting/DroneContestTest.class
@@ -49,9 +49,9 @@ searching/ArrayBSTTest.class
 sorting/MergeSortTest.class
 strings/IncrementalHashTest.class
 sorting/SortLinkedListTest.class
+sorting/BinaryHeapTest.class
 sorting/PancakeSortingTest.class
 sorting/MedianHeapTest.class
-sorting/BinaryHeapTest.class
 searching/RedBlackTreeConverterTest.class
 graphs/DepthFirstPathsTest.class
 strings/AutoCompleterTest.class
@@ -61,8 +61,8 @@ searching/PreorderToBSTTest.class
 sorting/GlobalWarmingImplTest.class
 graphs/GalaxyPathTest.class
 searching/LinearProbingHashSTTest.class
-strings/HuffmanTest.class
 fundamentals/SegmentedListTest.class
+strings/HuffmanTest.class
 sorting/MinMaxHeapTest.class
 sorting/UnionTest.class
 graphs/GlobalWarmingTest.class
